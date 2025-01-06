@@ -63,7 +63,7 @@ We welcome contributions! To contribute to this project, please follow these ste
 Please ensure that your code adheres to the project's coding style, and that it has been tested before submitting.
 
 ## License
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the **Apache License**. See the https://www.apache.org/licenses/LICENSE-2.0 (License) file for more details.
 
 ## FAQ
 1. **How do I search for a contact?**
