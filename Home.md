@@ -76,7 +76,7 @@ This project is licensed under the **Apache License**. See the https://www.apach
 - Yes, you can restore deleted contacts using a backup file.
 
 ## Acknowledgements
-- Special thanks to Wafa Abbas and Muhammad Zaman
-[Proposal_ Contact Book Management System.pdf](https://github.com/user-attachments/files/18323560/Proposal_.Contact.Book.Management.System.pdf)
- for providing useful insights on C++ syntax and libraries.
-- Thanks to contributors who helped improve the functionality of the project.
+### Thanks to Contributors
+- Special thanks to [Muhammad Wafa Abbas](https://github.com/Malik-WafaAbbas) for their assistance with improving the backup feature.  
+- Appreciation to [Muhammad Zaman](https://github.com/ManiXheikh) for their valuable feedback and support in testing the project.  
+
